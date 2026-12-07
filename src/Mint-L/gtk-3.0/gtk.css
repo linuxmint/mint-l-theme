@@ -4041,6 +4041,8 @@ window.background.lightdm .lightdm-combo {
 @define-color theme_unfocused_text_color #303030;
 @define-color theme_unfocused_bg_color #F0F0F0;
 @define-color theme_unfocused_base_color #ffffff;
+@define-color theme_unfocused_selected_bg_color #92b372;
+@define-color theme_unfocused_selected_fg_color #ffffff;
 @define-color borders #BDBDBD;
 @define-color unfocused_borders #BDBDBD;
 @define-color warning_color #f27835;
