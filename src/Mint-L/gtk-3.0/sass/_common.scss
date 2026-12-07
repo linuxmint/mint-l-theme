@@ -136,6 +136,15 @@ label {
   color: $dim_label_fg_color;
 }
 
+// The titlebar of Darker is dark while the rest of the window is light
+@if $darker=='true' {
+  headerbar .dim-label,
+  .titlebar .dim-label {
+    color: inherit;
+    opacity: 0.55;
+  }
+}
+
 assistant {
   .sidebar {
     background-color: $base_color;

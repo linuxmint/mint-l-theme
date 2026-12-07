@@ -80,6 +80,14 @@ label:disabled {
 popover.background label.separator, label.separator {
   color: rgba(48, 48, 48, 0.65); }
 
+headerbar .dim-label,
+headerbar popover.background label.separator,
+popover.background headerbar label.separator, headerbar label.separator,
+.titlebar .dim-label,
+.titlebar label.separator {
+  color: inherit;
+  opacity: 0.55; }
+
 assistant .sidebar {
   background-color: #ffffff;
   border-top: 1px solid #BDBDBD; }
