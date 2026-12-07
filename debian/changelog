@@ -1,3 +1,10 @@
+mint-l-theme (2.0.12) adrien; urgency=medium
+
+  [ Michael Webster ]
+  * Gtk3: Add theme_unfocused_selected_bg|fg_color
+
+ -- Clement Lefebvre <root@linuxmint.com>  Mon, 07 Dec 2026 14:18:06 +0000
+
 mint-l-theme (2.0.11) adrien; urgency=medium
 
   [ Michael Webster ]
