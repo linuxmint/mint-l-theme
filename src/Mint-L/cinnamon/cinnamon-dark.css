@@ -1798,7 +1798,7 @@ StScrollBar {
   font-weight: 800;
   font-size: 1.818em; }
 
-.message-dialog-content .message-dialog-title, .dialog .confirm-dialog-title {
+.autorun-dialog .dialog-content-box .autorun-dialog-heading, .message-dialog-content .message-dialog-title, .dialog .confirm-dialog-title {
   font-weight: 800;
   font-size: 1.364em; }
 
@@ -1806,7 +1806,7 @@ StScrollBar {
   font-weight: 700;
   font-size: 1.364em; }
 
-.screen-shield .albumart-widget .albumart-track-info-box .albumart-artist, .message-dialog-content .message-dialog-title.lightweight {
+.screen-shield .albumart-widget .albumart-track-info-box .albumart-artist, .autorun-dialog .dialog-content-box .autorun-dialog-subheading, .message-dialog-content .message-dialog-title.lightweight {
   font-weight: 700;
   font-size: 1.182em; }
 
@@ -1943,9 +1943,18 @@ StScrollBar {
   .dialog-list .dialog-list-scrollview {
     max-height: 200px; }
   .dialog-list .dialog-list-box {
-    spacing: 1em; }
+    spacing: 1em;
+    border-radius: 4px; }
     .dialog-list .dialog-list-box .dialog-list-item {
-      spacing: 1em; }
+      spacing: 1em;
+      border-radius: 4px;
+      padding: 6px 12px;
+      transition-duration: 100ms; }
+      .dialog-list .dialog-list-box .dialog-list-item:hover {
+        background-color: #535353; }
+      .dialog-list .dialog-list-box .dialog-list-item:selected {
+        color: #ffffff;
+        background-color: #92b372; }
       .dialog-list .dialog-list-box .dialog-list-item .dialog-list-item-title {
         font-weight: bold; }
       .dialog-list .dialog-list-box .dialog-list-item .dialog-list-item-description {
@@ -2016,6 +2025,28 @@ StScrollBar {
   padding: 6px 36px; }
   .polkit-dialog-user-combo:insensitive {
     color: #f0f0f0; }
+
+.autorun-dialog .dialog-content-box .dialog-list .dialog-list-box, .processes-dialog .dialog-content-box .dialog-list .dialog-list-box {
+  background-color: #3e3e3e;
+  spacing: 0; }
+  .autorun-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item, .processes-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item {
+    border-radius: 0; }
+    .autorun-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item:first-child, .processes-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item:first-child {
+      border-radius: 4px 4px 0 0; }
+    .autorun-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item:last-child, .processes-dialog .dialog-content-box .dialog-list .dialog-list-box .dialog-list-item:last-child {
+      border-radius: 0 0 4px 4px; }
+
+.autorun-dialog {
+  min-width: 30em; }
+  .autorun-dialog .dialog-content-box {
+    margin-top: 4px;
+    margin-bottom: 12px;
+    spacing: 12px;
+    max-width: 28em; }
+    .autorun-dialog .dialog-content-box .autorun-dialog-heading {
+      text-align: center; }
+    .autorun-dialog .dialog-content-box .autorun-dialog-subheading {
+      text-align: center; }
 
 .hover-click-dialog {
   padding: 6px;
